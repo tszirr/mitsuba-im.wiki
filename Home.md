@@ -16,6 +16,8 @@ Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (s
 [![Build status](https://ci.appveyor.com/api/projects/status/5x9me6a6wtihtojl/branch/master?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-im/branch/master)
 [![Build status](https://ci.appveyor.com/api/projects/status/0gvs85hfv3rmv2sm/branch/master?svg=true&passingText=windows:passing&failingText=windows:failing&pendingText=windows:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-im-win/branch/master)
 
+(Immediate-mode fork, CMake, dependencies from source)
+
 ***
 
 **vf-backport0.5.0-qt5:** 
@@ -26,10 +28,14 @@ Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (s
 [![Build status](https://ci.appveyor.com/api/projects/status/l334bpgpxbepw5r4/branch/v-backport0.5.0-qt5?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports5/branch/v-backport0.5.0-qt5)
 [![Build status](https://ci.appveyor.com/api/projects/status/l334bpgpxbepw5r4/branch/v-backport0.5.0-qt5?svg=true&passingText=windows:passing&failingText=windows:failing&pendingText=windows:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports5-win/branch/v-backport0.5.0-qt5)
 
+(Upstream w/ and w/o fixes, CMake and SCons)
+
 ***
 
 **vanilla-future:** 
 [![Build status](https://ci.appveyor.com/api/projects/status/qucloe6x2xnok4x8/branch/vanilla-future?svg=true)](https://ci.appveyor.com/project/tszirr/mitsuba-vanilla/branch/vanilla-future)
+
+(Upstream w/ fixes, SCons. Some of the included fixes are required for compilation on Linux)
 
 ***
 
@@ -40,3 +46,5 @@ Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (s
 **v-backport0.5.0-qt4:** 
 [![Build status](https://ci.appveyor.com/api/projects/status/u12powry2w5fnjct/branch/v-backport0.5.0-qt4?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports/branch/v-backport0.5.0-qt4)
 [![Build status](https://ci.appveyor.com/api/projects/status/u12powry2w5fnjct/branch/v-backport0.5.0-qt4?svg=true&passingText=windows:passing&failingText=windows:failing&pendingText=windows:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports-win/branch/v-backport0.5.0-qt4)
+
+(Upstream w/ and w/o fixes, pinned on Qt4, CMake and SCons)
