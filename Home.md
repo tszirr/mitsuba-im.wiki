@@ -9,3 +9,29 @@ This repository provides several branches with updates to the upstream mitsuba:
 * **vanilla, vanilla-future, vanilla-cream:** Pure upstream master (also not the interactive fork!), additional fixes, and extras (like DBOR)
 
 Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (see green checkmarks / AppVeyor badge links). See build logs for the required steps on each respective platform.
+
+## Build Status
+
+**master:** 
+[![Build status](https://ci.appveyor.com/api/projects/status/5x9me6a6wtihtojl/branch/master?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-im/branch/master)
+[![Build status](https://ci.appveyor.com/api/projects/status/0gvs85hfv3rmv2sm/branch/master?svg=true&passingText=windows:passing&failingText=windows:failing&pendingText=windows:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-im-win/branch/master)
+
+***
+
+**vf-backport0.5.0-qt5:** 
+[![Build status](https://ci.appveyor.com/api/projects/status/l334bpgpxbepw5r4/branch/vf-backport0.5.0-qt5?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports5/branch/vf-backport0.5.0-qt5)
+[![Build status](https://ci.appveyor.com/api/projects/status/l334bpgpxbepw5r4/branch/vf-backport0.5.0-qt5?svg=true&passingText=windows:passing&failingText=windows:failing&pendingText=windows:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports5-win/branch/vf-backport0.5.0-qt5)
+
+**v-backport0.5.0-qt5:** 
+[![Build status](https://ci.appveyor.com/api/projects/status/l334bpgpxbepw5r4/branch/v-backport0.5.0-qt5?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports5/branch/v-backport0.5.0-qt5)
+[![Build status](https://ci.appveyor.com/api/projects/status/l334bpgpxbepw5r4/branch/v-backport0.5.0-qt5?svg=true&passingText=windows:passing&failingText=windows:failing&pendingText=windows:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports5-win/branch/v-backport0.5.0-qt5)
+
+***
+
+**vf-backport0.5.0-qt4:** 
+[![Build status](https://ci.appveyor.com/api/projects/status/u12powry2w5fnjct/branch/vf-backport0.5.0-qt4?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports/branch/vf-backport0.5.0-qt4)
+[![Build status](https://ci.appveyor.com/api/projects/status/u12powry2w5fnjct/branch/vf-backport0.5.0-qt4?svg=true&passingText=windows:passing&failingText=windows:failing&pendingText=windows:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports-win/branch/vf-backport0.5.0-qt4)
+
+**v-backport0.5.0-qt4:** 
+[![Build status](https://ci.appveyor.com/api/projects/status/u12powry2w5fnjct/branch/v-backport0.5.0-qt4?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports/branch/v-backport0.5.0-qt4)
+[![Build status](https://ci.appveyor.com/api/projects/status/u12powry2w5fnjct/branch/v-backport0.5.0-qt4?svg=true&passingText=windows:passing&failingText=windows:failing&pendingText=windows:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports-win/branch/v-backport0.5.0-qt4)
