@@ -28,6 +28,11 @@ Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (s
 
 ***
 
+**vanilla-future:** 
+[![Build status](https://ci.appveyor.com/api/projects/status/qucloe6x2xnok4x8/branch/vanilla-future?svg=true)](https://ci.appveyor.com/project/tszirr/mitsuba-vanilla/branch/vanilla-future)
+
+***
+
 **vf-backport0.5.0-qt4:** 
 [![Build status](https://ci.appveyor.com/api/projects/status/u12powry2w5fnjct/branch/vf-backport0.5.0-qt4?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports/branch/vf-backport0.5.0-qt4)
 [![Build status](https://ci.appveyor.com/api/projects/status/u12powry2w5fnjct/branch/vf-backport0.5.0-qt4?svg=true&passingText=windows:passing&failingText=windows:failing&pendingText=windows:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-backports-win/branch/vf-backport0.5.0-qt4)
