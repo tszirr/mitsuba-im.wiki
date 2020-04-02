@@ -6,4 +6,4 @@ This repository provides several branches with updates to the upstream mitsuba:
 
 * **vanilla, vanilla-future, vanilla-cream:** Pure upstream master (also not the interactive fork!), additional fixes, and extras (like DBOR)
 
-Most branches are continuously checked to compile on both stock Ubuntu and VS 2017 (see green checkmarks / AppVeyor badge links). See build logs for the required steps on each respective platforms.
+Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (see green checkmarks / AppVeyor badge links). See build logs for the required steps on each respective platform.
