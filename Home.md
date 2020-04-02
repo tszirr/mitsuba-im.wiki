@@ -1,3 +1,5 @@
+# Overview of branches
+
 This repository provides several branches with updates to the upstream mitsuba:
 
 * **master / experimental-*:** the interactive fork with live preview, camera movement, reduced dependencies and simplified programming interfaces
