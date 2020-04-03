@@ -18,6 +18,11 @@ Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (s
 
 (Immediate-mode fork, CMake, dependencies from source)
 
+**experimental-cream:** 
+[![Build status](https://ci.appveyor.com/api/projects/status/5x9me6a6wtihtojl/branch/experimental-cream?svg=true)](https://ci.appveyor.com/project/tszirr/mitsuba-im/branch/experimental-cream)
+
+(+ DBOR framebuffers working with many integrators, command line only, MLT or PSSMLT via non-classic interfaces)
+
 ***
 
 **vf-backport0.5.0-qt5:** 
@@ -36,6 +41,11 @@ Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (s
 [![Build status](https://ci.appveyor.com/api/projects/status/qucloe6x2xnok4x8/branch/vanilla-future?svg=true)](https://ci.appveyor.com/project/tszirr/mitsuba-vanilla/branch/vanilla-future)
 
 (Upstream w/ fixes, SCons. Some of the included fixes are required for compilation on Linux)
+
+**vanilla-cream + _git merge vanilla-fixes_:** 
+[![Build status](https://ci.appveyor.com/api/projects/status/qucloe6x2xnok4x8/branch/vanilla-cream?svg=true)](https://ci.appveyor.com/project/tszirr/mitsuba-vanilla/branch/vanilla-cream)
+
+(+ DBOR framebuffers working with many integrators, not MLT or PSSMLT)
 
 ***
 
