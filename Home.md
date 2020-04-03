@@ -21,7 +21,7 @@ Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (s
 **experimental-cream:** 
 [![Build status](https://ci.appveyor.com/api/projects/status/5x9me6a6wtihtojl/branch/experimental-cream?svg=true)](https://ci.appveyor.com/project/tszirr/mitsuba-im/branch/experimental-cream)
 
-(+ DBOR framebuffers working with many integrators, command line only, MLT or PSSMLT for configurations compatible with responsive interfaces)
+(+ DBOR framebuffers working with many integrators, MLT or PSSMLT for configurations compatible with responsive interfaces. Currently command line only.)
 
 ***
 
@@ -45,7 +45,7 @@ Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (s
 **vanilla-cream + _git merge vanilla-fixes_:** 
 [![Build status](https://ci.appveyor.com/api/projects/status/qucloe6x2xnok4x8/branch/vanilla-cream?svg=true)](https://ci.appveyor.com/project/tszirr/mitsuba-vanilla/branch/vanilla-cream)
 
-(+ DBOR framebuffers working with many integrators, not MLT or PSSMLT)
+(+ DBOR framebuffers working with many integrators, not MLT or PSSMLT. Command line only.)
 
 ***
 
