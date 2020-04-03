@@ -10,7 +10,7 @@ This repository provides several branches with updates to the upstream mitsuba:
 
 Most branches are continuously checked to compile on stock Ubuntu and VS 2017 (see green checkmarks / AppVeyor badge links). See build logs for the required steps on each respective platform.
 
-## Build Status / Details
+## Build Status & Details
 
 **master:** 
 [![Build status](https://ci.appveyor.com/api/projects/status/5x9me6a6wtihtojl/branch/master?svg=true&passingText=linux:passing&failingText=linux:failing&pendingText=linux:pending)](https://ci.appveyor.com/project/tszirr/mitsuba-im/branch/master)
